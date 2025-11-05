@@ -1,0 +1,707 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      integrity="sha512-..."
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="shortcut icon" href="img/profil.png" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/main.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ark J Groupe AS | Renholdstjeneste som leverer</title>
+  </head>
+  <body>
+    <!-- HEADER SECTION -->
+
+    <header>
+      <div class="container">
+        <nav class="navbar">
+          <a href="index.html" class="current">
+            <img src="img/ajg-logo.png" class="logo" alt="Khan Trades Logo" />
+          </a>
+          <ul class="nav-menu">
+            <li class="nav-item">
+              <a href="index.html" class="nav-link current" id="home"
+                >Forside</a
+              >
+            </li>
+            <li class="nav-item has-submenu">
+              <a class="nav-link submenu-toggle" id="services">
+                Tjenester <span class="caret" aria-hidden="true">▾</span>
+              </a>
+              <ul class="submenu">
+                <li>
+                  <a href="renhold.html">Renhold</a>
+                </li>
+                <li><a href="flytting.html">Flytting</a></li>
+                <li><a href="fasadevask.html">Fasadevask</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a href="omoss.html" class="nav-link" id="about">Om oss</a>
+            </li>
+            <li class="nav-item">
+              <a href="ls.html" class="nav-link">Ledige stilliger</a>
+            </li>
+
+            <li class="nav-item">
+              <a href="kontakt.html" class="nav-link darkerr" id="contact"
+                >Kontakt oss <i class="fa-solid fa-circle-user"></i
+              ></a>
+            </li>
+          </ul>
+
+          <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-copy">
+            <h1 id="hero-title">
+              Dyktige renholdere som <span>leverer kvalitet.</span>
+            </h1>
+            <p id="hero-description">
+              Renholdstjeneste som faktisk leverer resultater for deg. Kontakt
+              oss idag!
+            </p>
+            <div class="btn-sec">
+              <a href="#kontakt" class="btn-contact">
+                <span id="cta-1">Be om tilbud</span>
+              </a>
+              <a href="tel:+4740560309" class="btn-contact ghost">
+                <span id="cta-ghost">
+                  <i class="fa fa-phone"></i> Ring oss: 405 60 309
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hero Section (Already included above) -->
+
+    <section class="blog-strip">
+      <div class="blog-head">
+        <h1>Våre tjenester</h1>
+        <a class="blog-all" href="omoss.html">Les mer →</a>
+
+        <!-- Navigasjonspiler -->
+        <div class="blog-nav">
+          <button class="blog-btn blog-prev" aria-label="Forrige">
+            <svg viewBox="0 0 24 24" width="18" height="18">
+              <path
+                d="M15 18L9 12l6-6"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <button class="blog-btn blog-next" aria-label="Neste">
+            <svg viewBox="0 0 24 24" width="18" height="18">
+              <path
+                d="M9 6l6 6-6 6"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Scroller -->
+      <div class="blog-scroller" id="blogScroller">
+        <article class="blog-card">
+          <span class="pill"> Renhold & Hovedrengjøring</span>
+          <h3>
+            Vi tilbyr daglig renhold og hovedrengjøring for bedrifter og private
+          </h3>
+          <div class="media">
+            <img src="img/maid.png" alt="Planlegging" />
+            <a class="go" href="renhold.html" aria-label="Les artikkel 2">→</a>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <span class="pill">Flyttevask & flyttehjelp</span>
+          <h3>Viste du at vi også tilbyr flyttehjelp & flyttevask?</h3>
+          <div class="media">
+            <img src="img/fltt.png" alt="HMS arbeid" />
+            <a class="go" href="flytting.html" aria-label="Les artikkel 5">→</a>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <span class="pill">Skuring &amp; Boning</span>
+          <h3>Glans og holdbarhet på gulv – dette anbefaler vi</h3>
+          <div class="media">
+            <img src="img/img5.png" alt="Gulvboning" />
+            <a class="go" href="renhold.html" aria-label="Les artikkel 4">→</a>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <span class="pill">Fasadevask</span>
+          <h3>Rene fasader – trygg metode uten skader</h3>
+          <div class="media">
+            <img src="img/fasad.JPG" alt="Fasadevask" />
+            <a class="go" href="hovedrenhold.html" aria-label="Les artikkel 3"
+              >→</a
+            >
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <span class="pill">trappevask </span>
+          <h3>Vi tilbyr også trappevask for bedrifter og private</h3>
+          <div class="media">
+            <img src="img/trapp.png" alt="Team renhold" />
+            <a class="go" href="renhold.html" aria-label="Les artikkel 1">→</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="clients-section" aria-labelledby="clients-title">
+      <div class="clients-wrap">
+        <!-- Venstre: tekst -->
+        <div class="clients-copy">
+          <h2 id="clients-title">Offentlig godkjent renhold</h2>
+          <p>
+            Vi er godkjent i Renholdsregisteret og leverer dokumentert kvalitet.
+            Det betyr trygge arbeidsforhold, forsikringer og ryddige prosesser –
+            forutsigbart for både private og bedrifter.
+          </p>
+          <a class="clients-link" href="omoss.html">Mer Informasjon</a>
+        </div>
+
+        <!-- Høyre: Én (1) logo/bilde -->
+        <div class="clients-media" aria-hidden="true">
+          <!-- Bytt src til ditt bilde/merke -->
+          <img
+            src="img/ofg.png"
+            alt="Offentlig godkjent renholdsbedrift"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="ajg-hero g-pad" aria-labelledby="ajg-hero-title">
+      <div class="ajg-wrap">
+        <div class="ajg-col ajg-text">
+          <h2 id="ajg-hero-title">
+            Bestill i dag – profesjonelt renhold, raskt utført.
+          </h2>
+
+          <p class="ajg-lead">
+            Rene lokaler gir bedre trivsel, færre sykefravær og et sterkere
+            førsteinntrykk. La oss ta renholdet profesjonelt.
+          </p>
+
+          <p class="ajg-sub">
+            Vi utfører grundig rengjøring av hele lokalet – fra tak til gulv,
+            for både private og bedrifter.
+          </p>
+
+          <div class="ajg-cta">
+            <a href="tel:92110059" class="ajg-call">
+              <span class="ajg-call-ico" aria-hidden="true">
+                <i class="fa-solid fa-phone"></i>
+              </span>
+              <span>405 60 309</span>
+            </a>
+
+            <a href="#kontakt" class="ajg-btn-ghost">Bestill hovedrengjøring</a>
+          </div>
+        </div>
+
+        <div class="ajg-col ajg-media">
+          <!-- Bytt ut bildet under -->
+          <img
+            src="img/maid.png"
+            alt="Team som utfører flyttetjenester innendørs"
+          />
+        </div>
+      </div>
+    </section>
+    <section class="why-choose-us">
+      <div class="container">
+        <h2>Hvorfor velge <span> Ark J Groupe? </span></h2>
+
+        <div class="features">
+          <div class="feature-box">
+            <div class="icon">👷‍♂️</div>
+            <h3>Erfarne fagfolk</h3>
+            <p>
+              Vårt team består av dyktige og pålitelige renholdseksperter som
+              leverer arbeid av høy kvalitet – hver gang.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <div class="icon">🌿</div>
+            <h3>Miljøvennlig renhold</h3>
+            <p>
+              Vi bruker miljøvennlige produkter og metoder som ivaretar både
+              helse, trivsel og miljøet rundt deg.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <div class="icon">🕒</div>
+            <h3>Fleksibel planlegging</h3>
+            <p>
+              Vi tilpasser renholdet etter din hverdag – slik at du får en
+              løsning som passer dine tider og behov.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <div class="icon">💰</div>
+            <h3>Ryddige priser</h3>
+            <p>
+              Hos oss får du alltid klare og rettferdige priser uten skjulte
+              kostnader – full oversikt og trygghet.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ajg-hero g-pad" aria-labelledby="ajg-hero-title">
+      <div class="ajg-wrap">
+        <div class="ajg-col ajg-media">
+          <!-- Bytt ut bildet under -->
+          <img
+            src="img/ansatte.jpg"
+            alt="Team som utfører flyttetjenester innendørs"
+          />
+        </div>
+        <div class="ajg-col ajg-text">
+          <h2 id="ajg-hero-title">
+            Vi har levert kvalitetsrenhold siden 2012.
+          </h2>
+
+          <p class="ajg-lead">
+            Vi har levert kvalitetsrenhold siden 2012, med fokus på trygge
+            rutiner, faglærte medarbeidere og løsninger tilpasset hvert enkelt
+            bygg. Hos oss får du pålitelig service, dokumentert kvalitet og rene
+            lokaler som skaper et bedre arbeidsmiljø.
+          </p>
+
+          <p class="ajg-sub">
+            Vi utfører grundig rengjøring av hele lokalet – fra tak til gulv,
+            for både private og bedrifter.
+          </p>
+
+          <div class="ajg-cta">
+            <a href="tel:92110059" class="ajg-call">
+              <span class="ajg-call-ico" aria-hidden="true">
+                <i class="fa-solid fa-phone"></i>
+              </span>
+              <span>405 60 309</span>
+            </a>
+
+            <a href="omoss.html" class="ajg-btn-ghost">Mer informasjon</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="d-app">
+      <div class="container-sm">
+        <div class="app-cont">
+          <div class="app-info">
+            <div class="info-down">
+              <h1>Så enkelt er det å bestille renhold hos oss.</h1>
+              <p>
+                Bestilling er enkelt hos oss. Send inn kontaktinformasjon og
+                tjenestebehov, så følger vi opp raskt.
+              </p>
+
+              <h5>Appen kommer snart</h5>
+
+              <div class="app-down">
+                <div class="apps">
+                  <img src="img/appaap.jpeg" alt="" />
+                </div>
+                <div class="apps">
+                  <img src="img/goapp.png" alt="" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="dif-app">
+            <img src="img/app.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT US -->
+    <section class="contact-band" aria-labelledby="contact-band-title">
+      <div class="cb-container">
+        <h2 id="contact-band-title" class="cb-title">Kontakt oss</h2>
+
+        <nav class="cb-items" aria-label="Kontakt">
+          <!-- Telefon -->
+          <a class="cb-item" href="tel:+4740560309">
+            <span class="cb-icon" aria-hidden="true">
+              <!-- phone icon (svg) -->
+              <svg
+                viewBox="0 0 24 24"
+                width="18"
+                height="18"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M22 16.92v2a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.11 3.18 2 2 0 0 1 4.1 1h2a2 2 0 0 1 2 1.72c.13.98.35 1.94.66 2.86a2 2 0 0 1-.45 2.11l-1.27 1.27a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.92.31 1.88.53 2.86.66A2 2 0 0 1 22 16.92z"
+                />
+              </svg>
+            </span>
+            <span class="cb-link">+47 405 60 309</span>
+          </a>
+
+          <!-- E-post -->
+          <a class="cb-item" href="mailto:info@arkjgroupe.com">
+            <span class="cb-icon" aria-hidden="true">
+              <!-- mail icon (svg) -->
+              <svg
+                viewBox="0 0 24 24"
+                width="18"
+                height="18"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"
+                />
+                <path d="m22 6-10 7L2 6" />
+              </svg>
+            </span>
+            <span class="cb-link">info@arkjgroupe.com</span>
+          </a>
+        </nav>
+      </div>
+    </section>
+    <section class="form-contact">
+      <div class="container">
+        <div class="grid-form">
+          <!-- Venstre: info/kontaktperson -->
+          <div class="form-info">
+            <h2>Vi hjelper deg med riktig renholdsløsning.</h2>
+
+            <div class="contact-card">
+              <div class="contact-image">
+                <img src="img/dagligleder.png" alt="Portrett av Morin Raj" />
+              </div>
+              <div class="contact-details">
+                <h3><strong>Morin Raj</strong></h3>
+                <p>Daglig leder</p>
+                <p>
+                  <a href="mailto:info@arkjgroupe.com">info@arkjgroupe.com</a
+                  ><br />
+                  <a href="tel:+4740560309">+47 405 60 309</a>
+                </p>
+              </div>
+            </div>
+            <div class="social-icons">
+              <div class="f">
+                <h4>Følg oss:</h4>
+              </div>
+              <a
+                href="https://www.instagram.com/dinkonto"
+                target="_blank"
+                aria-label="Instagram"
+              >
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a
+                href="https://www.facebook.com/dinkonto"
+                target="_blank"
+                aria-label="Facebook"
+              >
+                <i class="fab fa-facebook"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/company/dinkonto"
+                target="_blank"
+                aria-label="LinkedIn"
+              >
+                <i class="fab fa-linkedin"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Høyre: skjema -->
+          <div class="form-input" id="kontakt">
+            <form
+              action="https://formsubmit.co/info@khantrades.com"
+              method="POST"
+              enctype="multipart/form-data"
+            >
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fname">Navn <span>*</span></label>
+                  <input
+                    type="text"
+                    id="fname"
+                    name="fullname"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="fphone">Telefonnummer <span>*</span></label>
+                  <input
+                    type="tel"
+                    id="fphone"
+                    name="phone"
+                    autocomplete="tel"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="femail">E-post <span>*</span></label>
+                  <input
+                    type="email"
+                    id="femail"
+                    name="email"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+
+                <!-- NY: nedtrekksmeny for tjenester -->
+                <div class="form-group">
+                  <label for="service">Velg tjeneste <span>*</span></label>
+                  <select id="service" name="service" required>
+                    <option value="" disabled selected>Velg en tjeneste</option>
+                    <option value="Daglig renhold">Daglig renhold</option>
+                    <option value="Hovedrengjøring">Hovedrengjøring</option>
+                    <option value="Fasadevask">Fasadevask</option>
+                    <option value="Flytting">Flytting</option>
+                    <option value="Skuring & Boning">Skuring & Boning</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="company">Bedriftsnavn</label>
+                <input
+                  type="text"
+                  id="company"
+                  name="company"
+                  autocomplete="organization"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Skriv til oss</label>
+                <textarea
+                  name="subject"
+                  id="subject"
+                  style="height: 200px"
+                  placeholder="Fortell kort hva du trenger hjelp med …"
+                ></textarea>
+              </div>
+
+              <div class="form-group">
+                <label for="pdf">Last opp PDF (valgfritt)</label>
+                <input type="file" id="pdf" name="pdf" accept=".pdf" />
+              </div>
+
+              <!-- FormSubmit-innstillinger -->
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="hidden" name="_template" value="table" />
+              <input
+                type="hidden"
+                name="_subject"
+                value="Ny henvendelse fra kontaktskjema – Ark J Groupe"
+              />
+              <input
+                type="hidden"
+                name="_next"
+                value="https://khantrades.com/thank-you.html"
+              />
+              <!-- Honeypot mot spam (brukes av FormSubmit) -->
+              <input
+                type="text"
+                name="_honey"
+                style="display: none"
+                tabindex="-1"
+                autocomplete="off"
+              />
+
+              <input type="submit" value="Send melding" />
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="footer">
+      <div class="container">
+        <div class="footer-row">
+          <div class="footer-col" id="footer">
+            <h4>Ark J Groupe AS</h4>
+            <ul class="links">
+              <li><a href="index.html">Forside</a></li>
+              <li><a href="tjeneste.html">Tjeneste</a></li>
+              <li><a href="omoss.html">Om oss</a></li>
+              <li><a href="ls.html">Ledige stilling</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Kontakt</h4>
+            <ul class="links">
+              <li>
+                <a
+                  href="https://www.google.com/maps?q=Strømsveien+70,+2010+Strømmen"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Åpne Strømsveien 70, 2010 Strømmen i Google Maps"
+                >
+                  Strømsveien 70, 2010 Strømmen
+                </a>
+              </li>
+              <li>
+                <a href="mailto:info@arkjgroupe.com">info@arkjgroupe.com</a>
+              </li>
+              <li><a href="tel:+47 405 60 309">+47 405 60 309</a></li>
+              <li><a href="kontakt.html">Kontakt form</a></li>
+              <li>
+                <a
+                  href="https://www.proff.no/sok?q=913128818"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Åpne Proff-søk for organisasjonsnummer 913 128 818"
+                >
+                  Org.nr 913 128 818
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Nyhetsbrev</h4>
+            <p></p>
+            <form
+              action="https://formsubmit.co/info@arkjgroupe.com"
+              method="POST"
+              class="newsletter-form"
+            >
+              <input
+                type="email"
+                placeholder="Din e-post"
+                name="email"
+                required
+              />
+              <button type="submit" class="btn-sub">Send</button>
+
+              <!-- Hidden options -->
+              <input type="hidden" name="_captcha" value="false" />
+              <input
+                type="hidden"
+                name="_next"
+                value="https://khantrades.com/thank-you.html"
+              />
+              <input
+                type="hidden"
+                name="_subject"
+                value="New Newsletter Subscriber"
+              />
+            </form>
+          </div>
+        </div>
+
+        <div class="u-foot">
+          <div class="koppirett">
+            <p>Copyright 2025 © Ark J Groupe AS</p>
+          </div>
+          <div class="utv">
+            <p>
+              Design og utvikling av
+              <a href="https://digitalsynlig.no/" class="link"
+                >Digitalsynlig.no</a
+              >
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      (function () {
+        const scroller = document.getElementById("blogScroller");
+        const prev = document.querySelector(".blog-prev");
+        const next = document.querySelector(".blog-next");
+
+        function step() {
+          return Math.max(320, Math.floor(scroller.clientWidth * 0.9));
+        }
+        function update() {
+          prev.disabled = scroller.scrollLeft <= 4;
+          next.disabled =
+            scroller.scrollLeft >=
+            scroller.scrollWidth - scroller.clientWidth - 4;
+        }
+        prev.addEventListener("click", () => {
+          scroller.scrollBy({ left: -step(), behavior: "smooth" });
+        });
+        next.addEventListener("click", () => {
+          scroller.scrollBy({ left: step(), behavior: "smooth" });
+        });
+        scroller.addEventListener("scroll", update, { passive: true });
+        window.addEventListener("load", update);
+        window.addEventListener("resize", update);
+      })();
+    </script>
+
+    <script src="js/app.js"></script>
+    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+  </body>
+</html>

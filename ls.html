@@ -1,0 +1,349 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      integrity="sha512-..."
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="shortcut icon" href="img/profil.png" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/main.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ark J Groupe AS | Renholdstjeneste som leverer</title>
+  </head>
+  <body>
+    <!-- HEADER SECTION -->
+
+    <header>
+      <div class="container">
+        <nav class="navbar">
+          <a href="index.html" class="current">
+            <img src="img/ajg-logo.png" class="logo" alt="Khan Trades Logo" />
+          </a>
+          <ul class="nav-menu">
+            <li class="nav-item">
+              <a href="index.html" class="nav-link current" id="home"
+                >Forside</a
+              >
+            </li>
+            <li class="nav-item has-submenu">
+              <a
+                href="tjenester.html"
+                class="nav-link submenu-toggle"
+                id="services"
+              >
+                Tjenester <span class="caret" aria-hidden="true">▾</span>
+              </a>
+              <ul class="submenu">
+                <li>
+                  <a href="renhold.html">Renhold</a>
+                </li>
+                <li><a href="flytting.html">Flytting</a></li>
+                <li><a href="fasadevask.html">Fasadevask</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a href="omoss.html" class="nav-link" id="about">Om oss</a>
+            </li>
+            <li class="nav-item">
+              <a href="ls.html" class="nav-link">Ledige stilliger</a>
+            </li>
+
+            <li class="nav-item">
+              <a href="kontakt.html" class="nav-link darkerr" id="contact"
+                >Kontakt oss <i class="fa-solid fa-circle-user"></i
+              ></a>
+            </li>
+          </ul>
+
+          <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <div class="stilling">
+      <div class="container-sm">
+        <div class="stil">
+          <div class="stil-sont">
+            <h3>Ingen ledige stillinger..</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="form-contact">
+      <div class="container">
+        <div class="grid-form">
+          <!-- Venstre: info/kontaktperson -->
+          <div class="form-info">
+            <h2>Vi hjelper deg med riktig renholdsløsning.</h2>
+
+            <div class="contact-card">
+              <div class="contact-image">
+                <img src="img/dagligleder.png" alt="Portrett av Morin Raj" />
+              </div>
+              <div class="contact-details">
+                <h3><strong>Morin Raj</strong></h3>
+                <p>Daglig leder – Norge</p>
+                <p>
+                  <a href="mailto:info@arkjgroupe.com">info@arkjgroupe.com</a
+                  ><br />
+                  <a href="tel:+4740560309">+47 405 60 309</a>
+                </p>
+              </div>
+            </div>
+            <div class="social-icons">
+              <div class="f">
+                <h4>Følg oss:</h4>
+              </div>
+              <a
+                href="https://www.instagram.com/dinkonto"
+                target="_blank"
+                aria-label="Instagram"
+              >
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a
+                href="https://www.facebook.com/dinkonto"
+                target="_blank"
+                aria-label="Facebook"
+              >
+                <i class="fab fa-facebook"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/company/dinkonto"
+                target="_blank"
+                aria-label="LinkedIn"
+              >
+                <i class="fab fa-linkedin"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Høyre: skjema -->
+          <div class="form-input" id="contact">
+            <form
+              action="https://formsubmit.co/info@khantrades.com"
+              method="POST"
+              enctype="multipart/form-data"
+            >
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fname">Navn <span>*</span></label>
+                  <input
+                    type="text"
+                    id="fname"
+                    name="fullname"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="fphone">Telefonnummer <span>*</span></label>
+                  <input
+                    type="tel"
+                    id="fphone"
+                    name="phone"
+                    autocomplete="tel"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="femail">E-post <span>*</span></label>
+                  <input
+                    type="email"
+                    id="femail"
+                    name="email"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+
+                <!-- NY: nedtrekksmeny for tjenester -->
+                <div class="form-group">
+                  <label for="service">Velg tjeneste <span>*</span></label>
+                  <select id="service" name="service" required>
+                    <option value="" disabled selected>Velg en tjeneste</option>
+                    <option value="Daglig renhold">Daglig renhold</option>
+                    <option value="Hovedrengjøring">Hovedrengjøring</option>
+                    <option value="Fasadevask">Fasadevask</option>
+                    <option value="Flytting">Flytting</option>
+                    <option value="Skuring & Boning">Skuring & Boning</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="company">Bedriftsnavn</label>
+                <input
+                  type="text"
+                  id="company"
+                  name="company"
+                  autocomplete="organization"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Skriv til oss</label>
+                <textarea
+                  name="subject"
+                  id="subject"
+                  style="height: 200px"
+                  placeholder="Fortell kort hva du trenger hjelp med …"
+                ></textarea>
+              </div>
+
+              <div class="form-group">
+                <label for="pdf">Last opp PDF (valgfritt)</label>
+                <input type="file" id="pdf" name="pdf" accept=".pdf" />
+              </div>
+
+              <!-- FormSubmit-innstillinger -->
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="hidden" name="_template" value="table" />
+              <input
+                type="hidden"
+                name="_subject"
+                value="Ny henvendelse fra kontaktskjema – Ark J Groupe"
+              />
+              <input
+                type="hidden"
+                name="_next"
+                value="https://khantrades.com/thank-you.html"
+              />
+              <!-- Honeypot mot spam (brukes av FormSubmit) -->
+              <input
+                type="text"
+                name="_honey"
+                style="display: none"
+                tabindex="-1"
+                autocomplete="off"
+              />
+
+              <input type="submit" value="Send melding" />
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="footer">
+      <div class="container">
+        <div class="footer-row">
+          <div class="footer-col" id="footer">
+            <h4>Ark J Groupe AS</h4>
+            <ul class="links">
+              <li><a href="index.html">Forside</a></li>
+              <li><a href="tjeneste.html">Tjeneste</a></li>
+              <li><a href="omoss.html">Om oss</a></li>
+              <li><a href="ls.html">Ledige stilling</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Kontakt</h4>
+            <ul class="links">
+              <li>
+                <a
+                  href="https://www.google.com/maps?q=Strømsveien+70,+2010+Strømmen"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Åpne Strømsveien 70, 2010 Strømmen i Google Maps"
+                >
+                  Strømsveien 70, 2010 Strømmen
+                </a>
+              </li>
+              <li>
+                <a href="mailto:info@arkjgroupe.com">info@arkjgroupe.com</a>
+              </li>
+              <li><a href="tel:+47 405 60 309">+47 405 60 309</a></li>
+              <li><a href="kontakt.html">Kontakt form</a></li>
+              <li>
+                <a
+                  href="https://www.proff.no/sok?q=913128818"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Åpne Proff-søk for organisasjonsnummer 913 128 818"
+                >
+                  Org.nr 913 128 818
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Nyhetsbrev</h4>
+            <p></p>
+            <form
+              action="https://formsubmit.co/info@arkjgroupe.com"
+              method="POST"
+              class="newsletter-form"
+            >
+              <input
+                type="email"
+                placeholder="Din e-post"
+                name="email"
+                required
+              />
+              <button type="submit" class="btn-sub">Send</button>
+
+              <!-- Hidden options -->
+              <input type="hidden" name="_captcha" value="false" />
+              <input
+                type="hidden"
+                name="_next"
+                value="https://khantrades.com/thank-you.html"
+              />
+              <input
+                type="hidden"
+                name="_subject"
+                value="New Newsletter Subscriber"
+              />
+            </form>
+          </div>
+        </div>
+
+        <div class="u-foot">
+          <div class="koppirett">
+            <p>Copyright 2025 © Ark J Groupe AS</p>
+          </div>
+          <div class="utv">
+            <p>
+              Design og utvikling av
+              <a href="https://digitalsynlig.no/" class="link"
+                >Digitalsynlig.no</a
+              >
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="js/app.js"></script>
+    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+  </body>
+</html>
